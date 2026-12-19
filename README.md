@@ -21,45 +21,50 @@
 
 The schedules, exercise mappings, sets, rests and modes come from the V1 catalog. Workout labels identify the program and slot. Coach names, coaching instructions and original descriptions are omitted. Five program titles have neutral labels. The public files contain no lifter accounts or training history.
 
-The silent 360 × 640 clips are AI-generated movement illustrations, not original Tonal class videos. They were reviewed for inclusion and have not been independently validated as exercise instruction. Demos fill blank slots or replace stock category diagrams. Existing videos and custom media stay in place. The 56 movements without an approved clip keep their current media. The movement index lists each included file and its SHA-256 checksum.
+The silent 360 × 640 clips are AI-generated movement illustrations, not original Tonal class videos. They were reviewed for inclusion and have not been independently validated as exercise instruction. Demos fill blank slots or replace stock category diagrams. Builds with verified demo upgrades also recognize 119 older form videos by exercise key and file checksums. Custom media stays in place. The 56 movements without an approved clip keep their current media. The movement index lists each included file and its SHA-256 checksum.
 
 ## Built for the Mound
 
-**Off-season strength for baseball pitchers · Tonal V1 · 12 weeks · 48 workouts · 20–40 minutes each**
+**Tonal V1 edition · 12 weeks · 4 sessions per week · 48 workouts · 25–45 minutes each**
 
 [Download Built for the Mound](https://raw.githubusercontent.com/Lightning51B/swonal-programs/main/Built-for-the-Mound.zip) · [Verify the ZIP](SHA256SUMS)
 
-Built for the Mound focuses on the glutes, hamstrings and upper back. Two lower-body sessions pair hip and leg strength with single-leg balance and lateral movement. Two upper-body sessions pair pulling and pressing with trunk stability and shoulder control. The last two weeks reduce lifting volume to leave more room for throwing.
+This off-season strength program for baseball pitchers alternates lower-body and upper-body sessions. The first eight weeks build volume with a lighter week after each block. The final block shifts toward lower-body strength and cuts volume during the last two weeks to leave room for throwing.
 
-The program covers strength training only. Plan the week around practices, bullpens and games with your pitching coach. Throwing drills, pitch counts and velocity testing are outside the program.
+All 18 exercises use cables. Have two Smart Handles, a bench and a rope ready. The ZIP includes 14 exact matches from the approved V1 collection and four illustrated demos for Farmer March, Seated Cable Row, the dual-handle hammer curl and the single-handle goblet squat. The illustrations show the equipment variations used here. The generated demos are visual references and have not been independently validated as coaching instruction.
 
 ### A typical week
 
-| Day | Session | Exercises | Time |
+| Day | Session | Exercises in order | Time |
 | --- | --- | --- | --- |
-| 1 · A | Hinge and single-leg strength | Romanian deadlift, bodyweight split squat, single-leg glute bridge, hamstring walkout, alternating dead bug | 30–40 min |
-| 2 · B | Upper back and trunk | Standing single-arm row, incline pushup, reverse fly, dual-handle hammer curl, Pallof press | 25–35 min |
-| 4 · C | Squat and lateral strength | Single-handle goblet squat, neutral-grip deadlift, lateral lunge, resisted calf raise, marching glute bridge | 30–40 min |
-| 5 · D | Light upper body and shoulder control | Seated cable row, standing chest press, wall scapular pushup, unloaded side-lying external rotation, alternating bird dog | 20–30 min |
+| 1 · A | Deadlift and single-leg strength | Neutral-grip deadlift, suitcase split squat, kickstand Romanian deadlift, resisted calf raise, standing Pallof press | 30–45 min |
+| 2 · B | Rows, bench and lats | Seated cable row, bench press, seated lat pulldown, reverse fly, dual-handle hammer curl | 30–40 min |
+| 4 · C | Squat and hamstrings | Single-handle goblet squat, handle Romanian deadlift, resisted lateral lunge, resisted calf raise, Farmer March | 30–45 min |
+| 5 · D | Upper back, chest and arms | Standing single-arm row, standing chest press, dual-handle hammer curl, rope face pull, rope tricep extension | 25–40 min |
 
-Days 3 and 7 are rest days. Day 6 is optional recovery outside Swonal. The four scheduled sessions use two handles, a stable bench, a mat and a wall.
+Days 3, 6 and 7 have no scheduled lifting. Coordinate throwing, practices and games with the pitching coach. The package covers strength training only.
 
-### How the 12 weeks progress
+### How the workload changes
 
-- **Weeks 1–4 · Foundation.** The first lift in A, B and C progresses from 2 sets of 8 to 2 sets of 10, then 2 sets of 12. Week 4 drops to one easy set per exercise.
-- **Weeks 5–8 · Muscle building.** Those same lifts move to 3 sets of 8, 9 and 10 reps across weeks 5–7. Week 8 reduces volume. Session D stays light throughout.
-- **Weeks 9–12 · Spring preparation.** Weeks 9 and 10 repeat the main lifts at 3 sets of 8. Week 11 trims sets, and week 12 finishes with one easy set per exercise.
+| Weeks | Focus | Work sets per week, excluding warm-ups |
+| --- | --- | --- |
+| 1–4 | Establish working weights, add a set, then add reps before the lighter week | 30 · 42 · 44 · 24 |
+| 5–8 | Build volume and reassess recovery in week 8 | 44 · 46 · 46 · 24 |
+| 9–12 | Start the main lower-body lifts at 3 × 6, move to 3 × 7, then taper | 42 · 42 · 26 · 22 |
 
-### Following the program in Swonal
+### Following the plan in Swonal
 
-Swonal includes the weekly sets, reps, rest intervals and six animated demos. For separate left and right steps, complete both sides before the scheduled rest. Alternating exercises show the combined rep count. In a workout title, **“3 reps left”** means finishing the set while you could still perform three more controlled reps.
+- **Warm-ups.** The first two lifts include 8 and 6 easy reps respectively, with 90 seconds of rest. Swonal targets 60% of the working weight, subject to the trainer minimum. The optional five-rep intermediate warm-up and shortened sessions for heavy throwing weeks are manual.
+- **Sides.** Complete both sides before resting on unilateral exercises. Farmer March shows the total knee lifts across both legs. For example, 12 means 6 per side.
+- **Effort.** The workout title gives the weekly reps in reserve. “3 reps left” means stopping while three more controlled reps are possible. The plan calls for at least 3 on upper-body lifts and 4 on face pulls and reverse flies. Use the easier target when the weekly goal is higher.
+- **Weight.** Check the recalled load and any Auto Adjust suggestions before each set. The plan uses standard resistance throughout. In weeks 5 and 9, review the first two lifts against weeks 2–3 and 6–7 respectively. The plan allows the smallest increase up to 5% only if both weeks met the rep, reserve and recovery targets. Swonal does not automate that decision.
 
-**Check the weight before each lift.** The program uses standard resistance and Swonal’s personalized weight recall. The original plan calls for manual load decisions, with no increases in weeks 4, 8, 11 or 12. Check any Auto Adjust suggestions against that plan. Warm-ups, cooldowns, optional jumps and shorter replacement sessions are manual. Split squats default to bodyweight throughout.
-
-For teen athletes, the original plan calls for prior physician approval, proper equipment fit, parent and teen agreement to Tonal’s terms, and continuous parent or guardian supervision. The original PDF and personal training records are excluded from the ZIP.
+For teen athletes, follow the plan’s physician approval, equipment fit, terms and parent or guardian supervision requirements. The original PDF and personal training records are excluded from this download.
 
 ### Import
 
-1. Download the program ZIP and keep it zipped. Use a Swonal build that supports version 3 catalogs with package-defined exercises and MP4 demos.
-2. In the companion, open **Import catalog**, select the ZIP and choose **Import to trainer**.
-3. Search the shared library for **Built for the Mound**. Importing makes the program available to all profiles. Enroll separately when ready.
+1. Download the ZIP and leave it zipped. Use a Swonal build with version 3 catalog, custom movement and MP4 support.
+2. In the companion, open **Import catalog**, select the ZIP and choose **Import to trainer** or **Import to server**.
+3. Search for **Built for the Mound** and look for **Tonal Edition** in the description. Enroll separately when ready.
+
+This edition has a new program ID. A regular import can keep the previous edition alongside it and leaves existing enrollments unchanged. Reimporting this same edition does not duplicate its workouts.
